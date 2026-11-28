@@ -3,7 +3,7 @@
     "pins": [
       {
         "package": "RoutableLogger",
-        "repositoryURL": "https://github.com/anton-plebanovich/RoutableLogger.git",
+        "repositoryURL": "https://github.com/APUtils/RoutableLogger.git",
         "state": {
           "branch": null,
           "revision": "754e0972cbf364e3bdfc27a0ad618eae50b6ef4c",

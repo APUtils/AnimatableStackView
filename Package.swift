@@ -15,7 +15,7 @@ let package = Package(
             targets: ["AnimatableView"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/anton-plebanovich/RoutableLogger.git", .upToNextMajor(from: "1.0.0")),
+        .package(url: "https://github.com/APUtils/RoutableLogger.git", .upToNextMajor(from: "1.0.0")),
     ],
     targets: [
         .target(
